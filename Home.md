@@ -21,35 +21,36 @@ the topics we cover in developing it are reusable.
 Here are the topics we'll cover to develop our model.
 
 * Project Jupyter ([Reference](https://github.com/csdms/ivy/blob/main/lessons/jupyter/index.md))
-    * JupyterHub: login to the *explore* Hub
-    * JupyterLab: show components
-    * Notebook: add commands in a new notebook
+  * JupyterHub: login to the *explore* Hub
+  * JupyterLab: show components
+  * Notebook: add commands in a new notebook
 * Build a diffusion model in a notebook ([Reference](https://github.com/csdms/ivy/blob/main/lessons/python/index.ipynb))
-    * Python libraries
-    * NumPy arrays
-    * Loops
-    * Conditionals
-    * Basic plotting with Matplotlib
+  * Python libraries
+  * NumPy arrays
+  * Loops
+  * Conditionals
+  * Basic plotting with Matplotlib
 * Shell (bash) commands ([Reference](https://github.com/csdms/ivy/blob/main/lessons/shell/index.md))
 * Version control with Git and GitHub ([Reference](https://github.com/csdms/ivy/blob/main/lessons/git/index.md))
-    * Set up SSH keys
-    * Create a repository for the diffusion model notebook
-    * Clone the repository to the *explore* Hub
+  * Set up SSH keys
+  * Create a repository for the diffusion model notebook
+  * Clone the repository to the *explore* Hub
 * Export a notebook to Python source code with `nbconvert`
 * Text editors and IDEs ([Reference](https://github.com/csdms/ivy/blob/main/lessons/editors/index.md))
 * Virtual environments ([Reference](https://github.com/csdms/ivy/blob/main/lessons/conda/environments.ipynb))
-    * Use `conda`
-    * Use `venv` (preferred)
+  * Use `conda`
+  * Use `venv` (preferred)
 * Refactor the diffusion model
-    * Modularize model script with functions
-	* Create a feature branch with Git
-    * Organize changes with a pull request
+  * Modularize model script with functions
+  * Create a feature branch with Git
+  * Organize changes with a pull request
 * Unit testing ([Reference](https://github.com/csdms/ivy/blob/main/lessons/best-practices/unit-testing.md))
 * Lint the model code
-	* Use `black` and `flake8`
+  * Use `black` and `flake8`
 * Package the model ([Reference](https://github.com/csdms/ivy/blob/main/lessons/python/modules.md))
-    * Write a basic `pyproject.toml` file
-    * Install model into a virtual environment with `pip`
+  * Write a basic `pyproject.toml` file
+  * Install model into a virtual environment with `pip`
+  * Tag version v0.1.0
 
 Here are a few more topics we can cover, given time.
 
