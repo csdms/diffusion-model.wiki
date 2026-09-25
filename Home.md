@@ -11,7 +11,7 @@ Along the way, we'll use the development of the model to explore:
 
 * concepts in Python (imports, loops, conditionals, arrays, functions)
 * software tools (shell, Git, conda)
-* software development practices (unit testing, refactoring, documentation, packaging)
+* software development practices (refactoring, pull requests, unit testing, documentation, packaging)
 
 Although the model is simple,
 the topics we cover in developing it are reusable.
