@@ -35,7 +35,7 @@ Here are the topics we'll cover to develop our model.
     * Set up SSH keys
     * Create a repository for the diffusion model notebook
     * Clone the repository to the *explore* Hub
-* Export a notebook to Python source code
+* Export a notebook to Python source code with `nbconvert`
 * Text editors and IDEs ([Reference](https://github.com/csdms/ivy/blob/main/lessons/editors/index.md))
 * Virtual environments ([Reference](https://github.com/csdms/ivy/blob/main/lessons/conda/environments.ipynb))
     * Use `conda`
