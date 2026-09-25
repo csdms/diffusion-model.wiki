@@ -59,5 +59,5 @@ Here are a few more topics we can cover, given time.
 * Document the model
     * Docstrings
     * Sphinx documentation system
-* Visualize model output with Jupyter widgets
+* Visualize model output interactively with Jupyter widgets
 
