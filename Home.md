@@ -39,7 +39,7 @@ Here are the topics we'll cover to develop our model.
 * Text editors and IDEs ([Reference](https://github.com/csdms/ivy/blob/main/lessons/editors/index.md))
 * Virtual environments ([Reference](https://github.com/csdms/ivy/blob/main/lessons/conda/environments.ipynb))
     * Use `conda`
-    * Use `venv` or `virtualenv`
+    * Use `venv` (preferred)
 * Refactor the diffusion model
     * Modularize model script with functions
 	* Create a feature branch with Git
