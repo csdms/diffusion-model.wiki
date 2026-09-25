@@ -24,13 +24,13 @@ Here are the topics we'll cover to develop our model.
     * JupyterHub: login to the *explore* Hub
     * JupyterLab: show components
     * Notebook: add commands in a new notebook
-* Shell (bash) commands ([Reference](https://github.com/csdms/ivy/blob/main/lessons/shell/index.md))
 * Build a diffusion model in a notebook ([Reference](https://github.com/csdms/ivy/blob/main/lessons/python/index.ipynb))
     * Python libraries
     * NumPy arrays
     * Loops
     * Conditionals
     * Basic plotting with Matplotlib
+* Shell (bash) commands ([Reference](https://github.com/csdms/ivy/blob/main/lessons/shell/index.md))
 * Version control with Git and GitHub ([Reference](https://github.com/csdms/ivy/blob/main/lessons/git/index.md))
     * Set up SSH keys
     * Create a repository for the diffusion model notebook
