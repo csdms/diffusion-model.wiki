@@ -44,6 +44,7 @@ Here are the topics we'll cover to develop our model.
   * Modularize model script with functions
   * Create a feature branch with Git
   * Organize changes with a pull request
+  * (Repeat)
 * Unit testing ([Reference](https://github.com/csdms/ivy/blob/main/lessons/best-practices/unit-testing.md))
 * Lint the model code
   * Use `black` and `flake8`
