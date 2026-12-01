@@ -60,6 +60,7 @@ Here are a few more topics we can cover, given time.
     * Try to import someone else's diffusion model
 * Document the model
     * Docstrings
+    * Improve the README ([Reference](https://onegoodtutorial.org/))
     * Sphinx documentation system
 * Visualize model output interactively with Jupyter widgets
 
